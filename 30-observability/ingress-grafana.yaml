@@ -15,10 +15,10 @@ spec:
   ingressClassName: nginx
   tls:
     - hosts:
-        - grafana.digitalwitch.online
+        - grafana.savytech.online
       secretName: grafana-tls
   rules:
-    - host: grafana.digitalwitch.online
+    - host: grafana.savytech.online
       http:
         paths:
           - path: /
