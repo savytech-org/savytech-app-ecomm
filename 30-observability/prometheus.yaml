@@ -50,7 +50,7 @@ spec:
             - --web.console.libraries=/etc/prometheus/console_libraries
             - --web.enable-lifecycle
             - --web.route-prefix=/
-            - --web.external-url=https://prometheus.digitalwitch.online/
+            - --web.external-url=https://prometheus.savytech.online/
             - --web.enable-otlp-receiver
             - --enable-feature=exemplar-storage
           ports:
