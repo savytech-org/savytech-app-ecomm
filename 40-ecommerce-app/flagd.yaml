@@ -163,8 +163,10 @@ spec:
             - name: OTEL_SERVICE_NAME
               value: flagd-ui
             # Public hostname; the UI's live websocket checks the browser origin
+            - name: PHX_SERVER
+              value: "true"
             - name: PHX_HOST
-              value: shop.digitalwitch.online
+              value: shop.savytech.online
             - name: SECRET_KEY_BASE
               valueFrom:
                 secretKeyRef: { name: app-secrets, key: FLAGD_UI_SECRET_KEY_BASE }
