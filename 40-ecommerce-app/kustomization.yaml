@@ -59,7 +59,7 @@ images:
   - name: 606938392618.dkr.ecr.us-east-1.amazonaws.com/ecomerce/fraud-detection
     newTag: "latest"
   - name: 606938392618.dkr.ecr.us-east-1.amazonaws.com/ecomerce/frontend
-    newTag: "latest"
+    newTag: "19"
   - name: 606938392618.dkr.ecr.us-east-1.amazonaws.com/ecomerce/frontend-proxy
     newTag: "latest"
   - name: 606938392618.dkr.ecr.us-east-1.amazonaws.com/ecomerce/image-provider
